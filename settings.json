@@ -1,4 +1,6 @@
 {
+	"workbench.colorTheme": "Quiet Light",
+
 	"chat.disableAIFeatures": true,
 
 	"editor.fontFamily": "Onncera Mono Aligned Bars 100",
@@ -49,9 +51,23 @@
 	"breadcrumbs.enabled": true,
 	"explorer.compactFolders": false,
 
-	"workbench.colorTheme": "Quiet Light", "workbench.iconTheme": "vs-minimal",
+	"workbench.iconTheme": "vs-minimal",
 	"workbench.tree.renderIndentGuides": "always", "workbench.tree.indent": 16,
 	"workbench.editor.enablePreviewFromQuickOpen": false,
+
+	"editor.codeLens": true,
+	"errorLens.enabledDiagnosticLevels": ["error", "warning", "info", "hint"],
+	"errorLens.followCursor": "allLines",
+	"errorLens.messageEnabled": true,
+	"errorLens.messageBackgroundMode": "message",
+	"errorLens.messageTemplate": "[$count] $severity $message  $source $code",
+	"errorLens.messageMaxChars": 4000,
+	"errorLens.codeLensEnabled": true,
+	"errorLens.codeLensTemplate": "$severity $message  $source $code",
+	"errorLens.codeLensLength": { "min": 0, "max": 4000 },
+	"errorLens.onSave": false,
+	"errorLens.ignoreDirty": false,
+	"errorLens.delay": 0,
 
 	"custom-ui-style.font.sansSerif": "'Onncera Mono Aligned Bars 92', monospace",
 	"custom-ui-style.font.monospace": "'Onncera Mono Aligned Bars 92', monospace",
