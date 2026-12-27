@@ -68,7 +68,7 @@
 	"errorLens.onSave": false,
 	"errorLens.ignoreDirty": false,
 	"errorLens.delay": 0,
-	"errorLens.severityText": ["Error:", "Warning:", "Info:", "Hint:"],
+	"errorLens.severityText": ["ERROR --->", "WARNING --->", "INFO --->", "HINT --->"],
 	"errorLens.gutterIconsEnabled": false,
 	"errorLens.statusBarIconsEnabled": false,
 
