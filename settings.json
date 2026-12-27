@@ -68,6 +68,9 @@
 	"errorLens.onSave": false,
 	"errorLens.ignoreDirty": false,
 	"errorLens.delay": 0,
+	"errorLens.severityText": ["Error:", "Warning:", "Info:", "Hint:"],
+	"errorLens.gutterIconsEnabled": false,
+	"errorLens.statusBarIconsEnabled": false,
 
 	"custom-ui-style.font.sansSerif": "'Onncera Mono Aligned Bars 92', monospace",
 	"custom-ui-style.font.monospace": "'Onncera Mono Aligned Bars 92', monospace",
