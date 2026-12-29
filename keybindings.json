@@ -382,7 +382,7 @@
 { "key": "ctrl+c", "command": "cancelRenameInput",       "when": "renameInputVisible && editorFocus" },
 { "key": "ctrl+c", "command": "quickInput.hide",         "when": "inQuickOpen" },
 
-	// zoomies
+	// FONT ZOOMIES
 	{ "key": "cmd+=", "command": "-workbench.action.zoomIn" },
 	{ "key": "cmd+=", "command": "editor.action.fontZoomIn",    "when": "!terminalFocus" },
 	{ "key": "cmd+=", "command": "workbench.action.terminal.fontZoomIn",    "when": "terminalFocus" },
@@ -394,6 +394,11 @@
 	{ "key": "cmd+0", "command": "-workbench.action.zoomReset" },
 	{ "key": "cmd+0", "command": "editor.action.fontZoomReset", "when": "!terminalFocus" },
 	{ "key": "cmd+0", "command": "workbench.action.terminal.fontZoomReset", "when": "terminalFocus" },
+
+	// UI'S ZOOMIES
+	{ "key": "cmd+alt+=", "command": "workbench.action.zoomIn" },
+	{ "key": "cmd+alt+-", "command": "workbench.action.zoomOut" },
+	{ "key": "cmd+alt+0", "command": "workbench.action.zoomReset" },	
 
 
 	// TODO - need better bindings for these commands . they are useful
